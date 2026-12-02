@@ -1,0 +1,4 @@
+# Static files are already ready to serve. No build command or dependencies.
+# Adding this file does not connect or change an existing Netlify project.
+[build]
+  publish = "dist"

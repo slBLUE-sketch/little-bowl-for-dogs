@@ -1,0 +1,28 @@
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.netlify/
+.openai/
+
+# Local dependencies and generated archives
+node_modules/
+releases/
+*.zip
+*.tar.gz
+__pycache__/
+*.pyc
+
+# Logs, temporary files, editor state
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

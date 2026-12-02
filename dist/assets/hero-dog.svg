@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img" aria-label="原创绘本插画：小狗安静地趴在饭碗旁">
+<defs><filter id="pastel" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence baseFrequency=".52" numOctaves="3" seed="17" result="noise"/><feComposite in="noise" in2="SourceGraphic" operator="in" result="grain"/><feBlend in="SourceGraphic" in2="grain" mode="soft-light"/></filter></defs>
+<ellipse cx="308" cy="242" rx="242" ry="10" fill="#b4b9a1" opacity=".13"/>
+<g stroke="#809078" stroke-width="2" fill="none" stroke-linecap="round">
+<path d="M87 235Q80 210 67 198M83 224Q70 219 62 220M80 214Q82 201 77 192"/>
+<path d="M527 235Q536 208 548 200M532 221Q544 219 552 223M539 210Q535 199 539 192"/>
+</g>
+<g filter="url(#pastel)" stroke="#846348" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M393 207Q455 215 458 171Q456 154 445 160Q447 182 419 181" fill="#c89963"/>
+<path d="M222 159Q278 127 342 151Q383 164 402 207L394 232L219 232L191 206Z" fill="#d3ac77"/>
+<path d="M267 177Q309 159 349 181" fill="none" stroke="#dab888" stroke-width="10"/>
+<path d="M278 214Q310 211 339 219L367 220Q383 223 379 234Q363 243 329 237L273 237" fill="#ead4ac"/>
+<path d="M315 228L316 235M328 229L329 236" fill="none" stroke="#c3a078" stroke-width="2"/>
+<path d="M184 150Q146 137 143 174Q141 204 163 214L184 193L204 159" fill="#ae7d50"/>
+<path d="M237 144Q263 131 278 150Q290 177 270 204L247 185" fill="#b48756"/>
+<path d="M175 155Q177 121 218 118Q255 118 267 151L264 190Q253 221 221 224Q183 222 174 192Z" fill="#dbb984"/>
+<path d="M194 177Q197 164 218 171Q240 164 249 180Q254 204 222 207Q193 206 194 177" fill="#f0dfbd" stroke="none"/>
+<path d="M192 159Q199 153 206 159M239 159Q247 153 253 159" fill="none" stroke="#624b38" stroke-width="3.5"/>
+<path d="M210 178Q222 174 233 178Q231 187 221 190Q213 186 210 178" fill="#72553b"/>
+<path d="M221 190V196M211 196Q220 204 231 195" fill="none" stroke="#76563d" stroke-width="2.2"/>
+<ellipse cx="188" cy="179" rx="9" ry="5" fill="#dba89c" stroke="none" opacity=".7"/><ellipse cx="256" cy="179" rx="8" ry="5" fill="#dba89c" stroke="none" opacity=".7"/>
+<path d="M184 210Q222 226 260 208" fill="none" stroke="#9caa8e" stroke-width="8"/><circle cx="224" cy="219" r="6" fill="#d3ae64" stroke-width="1.5"/>
+<path d="M171 219Q191 215 214 221L245 222Q263 225 258 235Q243 243 210 238L166 238Q153 234 158 227Z" fill="#edd8b2"/>
+<path d="M182 229L183 237M195 230L196 237" fill="none" stroke="#c3a078" stroke-width="2"/>
+<path d="M81 218L90 254Q116 265 153 254L162 218" fill="#cba3a0" stroke="#927270"/>
+<ellipse cx="121" cy="218" rx="41" ry="12" fill="#ead1c7" stroke="#927270"/>
+<ellipse cx="121" cy="217" rx="32" ry="7" fill="#9b7a59" stroke="none"/>
+<g fill="#c6a475" stroke="none"><ellipse cx="104" cy="215" rx="5" ry="3"/><ellipse cx="119" cy="218" rx="5" ry="3"/><ellipse cx="133" cy="214" rx="5" ry="3"/><ellipse cx="142" cy="218" rx="4" ry="2.5"/></g>
+<path d="M113 239Q114 234 118 235Q121 232 124 236Q129 234 130 239Q134 243 129 246L115 246Q109 244 113 239" fill="#f6e7d7" stroke="none"/>
+</g>
+<g fill="#d3ae64" opacity=".7"><path d="M320 80L322 87L329 89L322 91L320 98L318 91L311 89L318 87Z"/><circle cx="156" cy="96" r="3"/><circle cx="383" cy="121" r="2.5"/></g>
+<path d="M417 100Q411 90 405 95Q398 103 417 115Q437 102 429 95Q421 91 417 100" fill="#d7b1a6" opacity=".75"/>
+</svg>

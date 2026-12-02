@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110" role="img" aria-label="小型犬原创插画">
+<defs><filter id="p"><feTurbulence baseFrequency=".75" numOctaves="3" seed="4" result="noise"/><feComposite in="noise" in2="SourceGraphic" operator="in" result="grain"/><feBlend in="SourceGraphic" in2="grain" mode="soft-light"/></filter></defs>
+<ellipse cx="70" cy="99" rx="38" ry="4" fill="#6e735b" opacity=".12"/>
+<g stroke="#765841" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#p)">
+<path d="M91 78Q116 83 111 67Q105 60 104 68" fill="none" stroke="#c3976a" stroke-width="8"/>
+<path d="M53 63Q47 83 50 95Q57 100 65 96L78 96Q89 99 93 93Q94 77 83 65" fill="#dcc49e"/>
+<path d="M56 75L55 95M78 77L78 96" fill="none" stroke="#b2926d"/>
+<path d="M45 37Q29 37 32 58Q36 72 45 62L53 44" fill="#b58357"/>
+<path d="M84 37Q102 34 103 54Q103 73 91 66L80 45" fill="#b58357"/>
+<path d="M43 43Q43 26 64 25Q85 23 91 40L91 60Q88 77 69 78Q48 77 43 63Z" fill="#ecd5af"/>
+<path d="M54 61Q55 51 66 54Q79 49 82 61Q83 72 68 73Q53 73 54 61" fill="#faf1df" stroke="none"/>
+<path d="M58 28Q56 20 61 17M65 26Q63 18 68 17" fill="none" stroke="#c9a476"/>
+<circle cx="55" cy="48" r="2.4" fill="#543f31" stroke="none"/><circle cx="79" cy="48" r="2.4" fill="#543f31" stroke="none"/>
+<path d="M63 59Q68 56 73 59Q71 64 68 64Q64 63 63 59" fill="#654a37"/>
+<path d="M68 64V67M62 67Q68 72 74 67" fill="none"/>
+<ellipse cx="50" cy="58" rx="5" ry="3" fill="#dea79d" stroke="none" opacity=".7"/><ellipse cx="85" cy="58" rx="5" ry="3" fill="#dea79d" stroke="none" opacity=".7"/>
+<path d="M51 77Q68 84 87 76" fill="none" stroke="#9eaf95" stroke-width="5"/><circle cx="68" cy="81" r="3" fill="#d1a85e" stroke-width="1"/>
+</g></svg>

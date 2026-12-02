@@ -1,0 +1,13 @@
+{
+  "name": "little-doggy-bowl",
+  "version": "1.0.0",
+  "description": "A simple and interactive daily feeding calculator for dogs.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/calculations.test.mjs",
+    "package:static": "python3 scripts/package-static.py",
+    "build:offline": "python3 scripts/build-offline.py"
+  },
+  "engines": { "node": ">=20" }
+}
