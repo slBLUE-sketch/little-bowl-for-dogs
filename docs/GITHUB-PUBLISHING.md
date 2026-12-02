@@ -4,7 +4,8 @@
 
 - 网站名称：小狗饭碗 · Little Doggy Bowl。
 - 使用维护者自行创建的现有 Public 仓库：[slBLUE-sketch/little-bowl-for-dogs](https://github.com/slBLUE-sketch/little-bowl-for-dogs)。不创建同名替代仓库。
-- 仓库简介：`A simple and interactive daily feeding calculator for dogs.`
+- 英文项目简介：`A simple and interactive daily feeding calculator for dogs.`（亦见 README）。
+- 仓库页面保留维护者设置的中文简介；当前集成支持文件写入，但修改仓库设置的请求返回 HTTP 403，未更改该简介。
 - 默认分支：`main`。
 - 授权状态：维护者选择暂不添加 `LICENSE`，保留现有权利。
 - 本次 GitHub 授权已核对为该仓库所属账号；发布前已确认仓库为空，上传内容为检查后的本项目文件。
